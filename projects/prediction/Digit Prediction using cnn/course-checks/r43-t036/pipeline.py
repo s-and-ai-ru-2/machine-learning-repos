@@ -100,6 +100,7 @@ def split_by_group(
             raise ValueError(f"label {label} needs at least three distinct groups")
         rng.shuffle(group_ids)
         for index, group_id in enumerate(group_ids):
+            # Reserve one whole group per split; keep any remainder in training.
             split_name = ("train", "validation", "test")[index] if index < 3 else "train"
             splits[split_name].extend(groups_by_label[label][group_id])
 
@@ -151,6 +152,7 @@ def _predict_and_loss(
             label: sum((value - center) ** 2 for value, center in zip(vector, centroid))
             for label, centroid in centroids.items()
         }
+        # Use the label as a stable tie-break when two centroids are equidistant.
         predictions.append(min(distances, key=lambda label: (distances[label], label)))
         squared_errors.append(distances[record["label"]] / len(vector))
     if not squared_errors:
