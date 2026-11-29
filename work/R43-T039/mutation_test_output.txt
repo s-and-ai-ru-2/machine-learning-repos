@@ -1,0 +1,27 @@
+....F
+======================================================================
+FAIL: test_train_only_threshold_produces_documented_validation_and_test_results (test_pipeline.SyntheticPipelineTests.test_train_only_threshold_produces_documented_validation_and_test_results)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<workspace>/projects/prediction/Heart Failure Prediction/course-checks/r43-t039/test_pipeline.py", line 65, in test_train_only_threshold_produces_documented_validation_and_test_results
+    self.assertEqual(
+    ~~~~~~~~~~~~~~~~^
+        predict_by_id(self.classifier, self.splits["test"]),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        {"r00": 0, "r04": 0},
+        ^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+AssertionError: {'r00': 0, 'r04': 1} != {'r00': 0, 'r04': 0}
+- {'r00': 0, 'r04': 1}
+?                   ^
+
++ {'r00': 0, 'r04': 0}
+?                   ^
+
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.001s
+
+FAILED (failures=1)
+exit_status=1

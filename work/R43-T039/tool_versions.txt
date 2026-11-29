@@ -1,0 +1,4 @@
+Python 3.14.7
+git version 2.56.1
+gh version 2.103.3 (2026-10-26)
+macOS-27.2.1-arm64-arm-64bit-Mach-O
