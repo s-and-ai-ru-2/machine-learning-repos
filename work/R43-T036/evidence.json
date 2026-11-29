@@ -1,0 +1,59 @@
+{
+  "task": "R43-T036 bounded CPU smoke run",
+  "tools": {
+    "python": "Python 3.14.7",
+    "git": "git version 2.56.1",
+    "dependencies": "Python standard library only"
+  },
+  "command": "python3 -m unittest discover -s 'projects/prediction/Digit Prediction using cnn/course-checks/r43-t036' -p \"test_*.py\"",
+  "inputs": {
+    "fixture_file": "projects/prediction/Digit Prediction using cnn/course-checks/r43-t036/fixtures.json",
+    "schema": ["record_id", "group_id", "pixels", "label"],
+    "sample_count": 6,
+    "seed": 36036,
+    "sample_groups_and_labels": [
+      {"record_id": "zero-001", "group_id": "zero-group-001", "label": 0},
+      {"record_id": "zero-002", "group_id": "zero-group-002", "label": 0},
+      {"record_id": "zero-003", "group_id": "zero-group-003", "label": 0},
+      {"record_id": "diagonal-001", "group_id": "diagonal-group-001", "label": 1},
+      {"record_id": "diagonal-002", "group_id": "diagonal-group-002", "label": 1},
+      {"record_id": "diagonal-003", "group_id": "diagonal-group-003", "label": 1}
+    ],
+    "patterns": {
+      "label_0": "4x4 all-zero grayscale pixels",
+      "label_1": "4x4 white (255) top-left to bottom-right diagonal; all other pixels 0"
+    }
+  },
+  "expected": {
+    "model": "nearest-centroid baseline (no gradient updates)",
+    "device": "cpu",
+    "sample_count": 6,
+    "split_sizes": {"train": 2, "validation": 2, "test": 2},
+    "test_predictions": [1, 0],
+    "prediction_shape": [2],
+    "validation_loss_finite": true,
+    "test_loss_finite": true,
+    "max_epochs": 1,
+    "max_update_steps": 20
+  },
+  "actual": {
+    "model": "nearest-centroid baseline (no gradient updates)",
+    "device": "cpu",
+    "sample_count": 6,
+    "split_sizes": {"train": 2, "validation": 2, "test": 2},
+    "test_predictions": [1, 0],
+    "prediction_shape": [2],
+    "validation_loss": 0.0,
+    "test_loss": 0.0,
+    "epochs": 0,
+    "update_steps": 0,
+    "bounds": {"samples_at_most": 32, "epochs_at_most": 1, "updates_at_most": 20},
+    "unittest": "Ran 6 tests in 0.001s; OK; exit code 0"
+  },
+  "assertion_failure_check": {
+    "method": "Temporarily changed the expected test predictions from [1, 0] to [999, 0], ran the exact unittest command, then restored the assertion.",
+    "actual_predictions": [1, 0],
+    "result": "Ran 6 tests with 1 failure; assertion reported actual (1, 0) versus deliberately wrong expected (999, 0); exit code 1"
+  },
+  "scope": "Synthetic pipeline smoke verification only; not MNIST and not evidence of real-world or useful predictive performance."
+}

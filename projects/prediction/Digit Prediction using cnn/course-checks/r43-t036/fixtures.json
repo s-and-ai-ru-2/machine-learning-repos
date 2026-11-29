@@ -1,0 +1,38 @@
+[
+  {
+    "record_id": "zero-001",
+    "group_id": "zero-group-001",
+    "pixels": [[0, 0, 0, 0], [0, 0, 0, 0], [0, 0, 0, 0], [0, 0, 0, 0]],
+    "label": 0
+  },
+  {
+    "record_id": "zero-002",
+    "group_id": "zero-group-002",
+    "pixels": [[0, 0, 0, 0], [0, 0, 0, 0], [0, 0, 0, 0], [0, 0, 0, 0]],
+    "label": 0
+  },
+  {
+    "record_id": "zero-003",
+    "group_id": "zero-group-003",
+    "pixels": [[0, 0, 0, 0], [0, 0, 0, 0], [0, 0, 0, 0], [0, 0, 0, 0]],
+    "label": 0
+  },
+  {
+    "record_id": "diagonal-001",
+    "group_id": "diagonal-group-001",
+    "pixels": [[255, 0, 0, 0], [0, 255, 0, 0], [0, 0, 255, 0], [0, 0, 0, 255]],
+    "label": 1
+  },
+  {
+    "record_id": "diagonal-002",
+    "group_id": "diagonal-group-002",
+    "pixels": [[255, 0, 0, 0], [0, 255, 0, 0], [0, 0, 255, 0], [0, 0, 0, 255]],
+    "label": 1
+  },
+  {
+    "record_id": "diagonal-003",
+    "group_id": "diagonal-group-003",
+    "pixels": [[255, 0, 0, 0], [0, 255, 0, 0], [0, 0, 255, 0], [0, 0, 0, 255]],
+    "label": 1
+  }
+]
