@@ -6,6 +6,8 @@ import csv
 from pathlib import Path
 from typing import Iterable
 
+from sklearn.linear_model import LogisticRegression
+
 
 FIXED_SEED = 42
 EXPECTED_COLUMNS = ["record_id", "group_id", "x1", "x2", "label"]
@@ -81,35 +83,35 @@ def split_fixture(
     return split_rows
 
 
-def train_threshold(
+def train_classifier(
     train_rows: Iterable[dict[str, str | int]],
-) -> float:
-    """Choose an x1 threshold by exhaustive, bounded, CPU-only training."""
+) -> LogisticRegression:
+    """Fit a bounded CPU-only classifier using only the training split."""
     train_rows = list(train_rows)
-    candidates = sorted({int(row["x1"]) for row in train_rows})
-    if not candidates:
+    if not train_rows:
         raise ValueError("train split cannot be empty")
+    if len({int(row["label"]) for row in train_rows}) != 2:
+        raise ValueError("train split must contain both label classes")
 
-    best_threshold = float(candidates[0])
-    best_errors = len(train_rows) + 1
-    for threshold in candidates:
-        errors = sum(
-            int(int(row["x1"]) >= threshold) != int(row["label"])
-            for row in train_rows
-        )
-        if errors < best_errors:
-            best_errors = errors
-            best_threshold = float(threshold)
-    return best_threshold
+    classifier = LogisticRegression(
+        random_state=FIXED_SEED,
+        solver="liblinear",
+        C=10.0,
+        max_iter=1000,
+    )
+    features = [[int(row["x1"]), int(row["x2"])] for row in train_rows]
+    labels = [int(row["label"]) for row in train_rows]
+    return classifier.fit(features, labels)
 
 
 def build_error_report(
     rows: Iterable[dict[str, str | int]],
-    threshold: float,
+    classifier: LogisticRegression,
 ) -> list[dict[str, str | int]]:
     report: list[dict[str, str | int]] = []
     for row in rows:
-        predicted = int(int(row["x1"]) >= threshold)
+        features = [[int(row["x1"]), int(row["x2"])]]
+        predicted = int(classifier.predict(features)[0])
         record_id = str(row["record_id"])
         if record_id == INJECTED_WRONG_RECORD:
             predicted = 0
@@ -173,8 +175,8 @@ if __name__ == "__main__":
     base_dir = Path(__file__).resolve().parent
     fixture = load_fixture(base_dir / "fixture.csv")
     splits = split_fixture(fixture)
-    threshold = train_threshold(splits["train"])
-    report = build_error_report(fixture, threshold)
+    classifier = train_classifier(splits["train"])
+    report = build_error_report(fixture, classifier)
     write_report(base_dir / "error_report.csv", report)
-    print(f"threshold={threshold:g}")
+    print(f"classifier={classifier.__class__.__name__}")
     print(aggregate_errors(report))

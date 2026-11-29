@@ -20,8 +20,7 @@ data source and is outside this bounded assignment.
 
 ## Fixed split and seed
 
-With fixed seed `42`, the implementation uses no randomness and applies this
-fixed stratified split:
+With fixed seed `42`, the implementation applies this fixed stratified split:
 
 | Split | Record IDs | Labels |
 |---|---|---|
@@ -29,9 +28,12 @@ fixed stratified split:
 | Validation | ccf-002, ccf-007 | 0, 1 |
 | Test | ccf-003, ccf-006 | 0, 1 |
 
-The train split derives the smallest bounded `x1 >= threshold` classifier.
-Validation and test rows remain explicitly separated. No NumPy, scikit-learn,
-network access, paid service, or GPU is required.
+The scikit-learn `LogisticRegression` classifier is fitted only on the train
+split. Validation and test rows remain explicitly separated. The classifier
+uses the `liblinear` solver, a fixed random state, and a 1,000-iteration cap.
+Its inverse regularization strength is fixed at `C=10.0` for this fixture.
+The check is CPU-only and uses no network access at runtime, paid service, or
+GPU. Exact package versions are pinned in `requirements.txt`.
 
 ## Deliberate error
 
@@ -47,6 +49,9 @@ must be 8 total, 7 correct, 1 error, 1 false negative, and 0 false positives.
 From the repository root:
 
 ```bash
+python3 -m venv .venv
+. .venv/bin/activate
+python3 -m pip install -r 'projects/detection/Credit Card Fraud Detection/course-checks/r43-t038/requirements.txt'
 python3 -m unittest discover -s 'projects/detection/Credit Card Fraud Detection/course-checks/r43-t038' -p "test_*.py"
 python3 'projects/detection/Credit Card Fraud Detection/course-checks/r43-t038/pipeline.py'
 ```

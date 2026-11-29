@@ -12,7 +12,7 @@ from pipeline import (  # noqa: E402
     build_error_report,
     load_fixture,
     split_fixture,
-    train_threshold,
+    train_classifier,
 )
 
 
@@ -21,8 +21,8 @@ class PipelineTests(unittest.TestCase):
     def setUpClass(cls):
         cls.rows = load_fixture(BASE_DIR / "fixture.csv")
         cls.splits = split_fixture(cls.rows)
-        cls.threshold = train_threshold(cls.splits["train"])
-        cls.report = build_error_report(cls.rows, cls.threshold)
+        cls.classifier = train_classifier(cls.splits["train"])
+        cls.report = build_error_report(cls.rows, cls.classifier)
 
     def test_literal_fixture_contract(self):
         self.assertEqual(len(self.rows), 8)
@@ -37,7 +37,21 @@ class PipelineTests(unittest.TestCase):
         )
 
     def test_fixed_stratified_split_is_explicit_and_complete(self):
-        self.assertEqual({len(rows) for rows in self.splits.values()}, {2, 4})
+        self.assertEqual(
+            {name: len(rows) for name, rows in self.splits.items()},
+            {"train": 4, "validation": 2, "test": 2},
+        )
+        self.assertEqual(
+            {
+                name: [row["record_id"] for row in rows]
+                for name, rows in self.splits.items()
+            },
+            {
+                "train": ["ccf-001", "ccf-004", "ccf-005", "ccf-008"],
+                "validation": ["ccf-002", "ccf-007"],
+                "test": ["ccf-003", "ccf-006"],
+            },
+        )
         all_ids = [
             str(row["record_id"])
             for split_rows in self.splits.values()
@@ -111,7 +125,12 @@ class PipelineTests(unittest.TestCase):
 
     def test_empty_train_split_is_a_failure(self):
         with self.assertRaises(ValueError):
-            train_threshold([])
+            train_classifier([])
+
+    def test_train_split_without_both_classes_is_a_failure(self):
+        only_negative = [row for row in self.splits["train"] if row["label"] == 0]
+        with self.assertRaises(ValueError):
+            train_classifier(only_negative)
 
 
 if __name__ == "__main__":

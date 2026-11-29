@@ -1,0 +1,20 @@
+...F....
+======================================================================
+FAIL: test_expected_report_matches_csv_fixture_output (test_pipeline.PipelineTests.test_expected_report_matches_csv_fixture_output)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/var/folders/p3/37g8jjr91vxccrnt6xzsq5jr0000gp/T/r43-t038-mutation-ccyz2oj8/r43-t038/test_pipeline.py", line 112, in test_expected_report_matches_csv_fixture_output
+    self.assertEqual(actual, expected)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+AssertionError: Lists differ: [{'re[59 chars]e': '0', 'reason_category': 'correct'}, {'reco[716 chars]ct'}] != [{'re[59 chars]e': '1', 'reason_category': 'correct'}, {'reco[716 chars]ct'}]
+
+First differing element 0:
+{'rec[33 chars]ue': '0', 'predicted_value': '0', 'reason_category': 'correct'}
+{'rec[33 chars]ue': '0', 'predicted_value': '1', 'reason_category': 'correct'}
+
+Diff is 1033 characters long. Set self.maxDiff to None to see it.
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.004s
+
+FAILED (failures=1)
