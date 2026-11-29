@@ -1,0 +1,21 @@
+{
+  "algorithm": "nearest_class_centroid_x1",
+  "centroids": {
+    "0": 1.0,
+    "1": 5.0
+  },
+  "classes": [
+    0,
+    1
+  ],
+  "format": "r43-t040-saved-pipeline",
+  "format_version": 1,
+  "input_fields": [
+    "record_id",
+    "group_id",
+    "x1",
+    "x2"
+  ],
+  "schema_version": 1,
+  "training_data_status": "synthetic_teaching_fixture"
+}

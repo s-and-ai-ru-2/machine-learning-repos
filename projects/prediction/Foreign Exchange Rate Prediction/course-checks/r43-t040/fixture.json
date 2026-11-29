@@ -1,0 +1,28 @@
+{
+  "data_status": "synthetic_teaching_fixture",
+  "schema_version": 1,
+  "schema": [
+    "record_id",
+    "group_id",
+    "x1",
+    "x2",
+    "label"
+  ],
+  "rows": [
+    {"record_id": "fx-row-001", "group_id": "fx-group-001", "x1": 0, "x2": 1, "label": 0},
+    {"record_id": "fx-row-002", "group_id": "fx-group-002", "x1": 1, "x2": 1, "label": 0},
+    {"record_id": "fx-row-003", "group_id": "fx-group-003", "x1": 2, "x2": 1, "label": 0},
+    {"record_id": "fx-row-004", "group_id": "fx-group-004", "x1": 3, "x2": 1, "label": 0},
+    {"record_id": "fx-row-005", "group_id": "fx-group-005", "x1": 4, "x2": 1, "label": 1},
+    {"record_id": "fx-row-006", "group_id": "fx-group-006", "x1": 5, "x2": 1, "label": 1},
+    {"record_id": "fx-row-007", "group_id": "fx-group-007", "x1": 6, "x2": 1, "label": 1},
+    {"record_id": "fx-row-008", "group_id": "fx-group-008", "x1": 7, "x2": 1, "label": 1}
+  ],
+  "split": {
+    "method": "fixed stratified assignment by label; row and group IDs are disjoint",
+    "seed": 2026,
+    "train": ["fx-row-001", "fx-row-003", "fx-row-005", "fx-row-007"],
+    "validation": ["fx-row-002", "fx-row-006"],
+    "test": ["fx-row-004", "fx-row-008"]
+  }
+}

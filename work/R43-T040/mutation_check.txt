@@ -1,0 +1,36 @@
+Mutation: changed expected prediction for fx-row-004 from 0 to 99 in a temporary test copy.
+Exit code: 1 (nonzero as required).
+...F..
+======================================================================
+FAIL: test_saved_pipeline_predictions_match_fitted_pipeline (test_pipeline.SavedPipelineTests.test_saved_pipeline_predictions_match_fitted_pipeline)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/var/folders/p3/37g8jjr91vxccrnt6xzsq5jr0000gp/T/r43-t040-mutation-hyzfd12p/test_pipeline.py", line 71, in test_saved_pipeline_predictions_match_fitted_pipeline
+    self.assertEqual(
+    ~~~~~~~~~~~~~~~~^
+        predict(fitted, request),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^
+        [{"record_id": "fx-row-004", "prediction": 99},
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+         {"record_id": "fx-row-008", "prediction": 1}],
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+AssertionError: Lists differ: [{'re[25 chars]prediction': 0}, {'record_id': 'fx-row-008', 'prediction': 1}] != [{'re[25 chars]prediction': 99}, {'record_id': 'fx-row-008', 'prediction': 1}]
+
+First differing element 0:
+{'record_id': 'fx-row-004', 'prediction': 0}
+{'record_id': 'fx-row-004', 'prediction': 99}
+
+- [{'prediction': 0, 'record_id': 'fx-row-004'},
+?                 ^
+
++ [{'prediction': 99, 'record_id': 'fx-row-004'},
+?                 ^^
+
+   {'prediction': 1, 'record_id': 'fx-row-008'}]
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.003s
+
+FAILED (failures=1)
