@@ -52,6 +52,8 @@ See [Organization Guide](docs/ORGANIZATION.md) for detailed structure.
 3. Follow our [Project Template](docs/project_template/README.md)
 4. Submit your pull request
 
+For a bounded, synthetic CPU smoke check associated with the [Digit Prediction using cnn project](projects/prediction/Digit%20Prediction%20using%20cnn/course-checks/r43-t036/README.md), see its scoped course-check documentation.
+
 This is complete beginner-friendly repo for gssoc beginners and new contributors will be given priority unlike FCFS issue on other repos.  
 Repeated issue creation for more scores will be considered has flag.
 If later found out, the points will be deducted. You can't be earning more than 60 points from this repo. Any technical feature addition is excluded.
