@@ -1,0 +1,6 @@
+Python: 3.14.7
+Implementation: CPython
+Executable: /opt/homebrew/opt/python@3.14/bin/python3.14
+NumPy: not used
+scikit-learn: not used
+Dependencies: Python standard library only

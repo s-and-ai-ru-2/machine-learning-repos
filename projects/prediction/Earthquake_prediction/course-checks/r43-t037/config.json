@@ -1,0 +1,15 @@
+{
+  "seed": 2601010313,
+  "schema_version": 1,
+  "feature_order": ["x1", "x2"],
+  "split_ids": {
+    "train": ["row-001", "row-002", "row-005", "row-006"],
+    "validation": ["row-003", "row-007"],
+    "test": ["row-004", "row-008"]
+  },
+  "algorithm": {
+    "name": "threshold",
+    "threshold": 4.0,
+    "positive_label": 1
+  }
+}

@@ -1,0 +1,31 @@
+Fixture:
+x1=[0,1,2,3,4,5,6,7]
+x2=[1,1,1,1,1,1,1,1]
+label=[0,0,0,0,1,1,1,1]
+
+Fixed split:
+train=[row-001,row-002,row-005,row-006]
+validation=[row-003,row-007]
+test=[row-004,row-008]
+
+Expected predictions:
+row-001=0
+row-002=0
+row-003=0
+row-004=0
+row-005=1
+row-006=1
+row-007=1
+row-008=1
+
+Actual predictions:
+row-001=0
+row-002=0
+row-003=0
+row-004=0
+row-005=1
+row-006=1
+row-007=1
+row-008=1
+
+Result: PASS
