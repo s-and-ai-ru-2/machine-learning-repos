@@ -1,0 +1,9 @@
+Python: 3.14.7
+Platform: Darwin 27.2.0 arm64
+NumPy: 2.5.5
+SciPy: 1.18.1
+scikit-learn: 1.9.1
+Classifier: LogisticRegression(solver=liblinear, C=10.0, max_iter=1000, random_state=42)
+Fixed seed: 42
+Offline runtime: yes
+CPU-only: yes
