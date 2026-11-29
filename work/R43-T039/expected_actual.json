@@ -1,0 +1,40 @@
+{
+  "actual": {
+    "test": {
+      "r00": 0,
+      "r04": 1
+    },
+    "validation": {
+      "r03": 0,
+      "r07": 1
+    }
+  },
+  "actual_test_after_reordering": {
+    "r00": 0,
+    "r04": 1
+  },
+  "expected": {
+    "test": {
+      "r00": 0,
+      "r04": 1
+    },
+    "validation": {
+      "r03": 0,
+      "r07": 1
+    }
+  },
+  "seed": 42,
+  "split_groups": {
+    "test": [
+      "g0"
+    ],
+    "train": [
+      "g1",
+      "g2"
+    ],
+    "validation": [
+      "g3"
+    ]
+  },
+  "threshold": 3.5
+}
