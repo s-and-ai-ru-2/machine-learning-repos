@@ -1,0 +1,6 @@
+Python: 3.14.7
+Platform: macOS-27.2.1-arm64-arm-64bit-Mach-O
+Git: git version 2.56.1
+Dependencies: Python standard library only; no NumPy, scikit-learn, or external dataset.
+Required unittest run: passed (6 tests).
+Expected-value mutation check: failed as intended (nonzero exit).

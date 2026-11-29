@@ -1,0 +1,34 @@
+{
+  "actual_test_predictions": [
+    {
+      "prediction": 0,
+      "record_id": "fx-row-004"
+    },
+    {
+      "prediction": 1,
+      "record_id": "fx-row-008"
+    }
+  ],
+  "expected_test_predictions": [
+    {
+      "prediction": 0,
+      "record_id": "fx-row-004"
+    },
+    {
+      "prediction": 1,
+      "record_id": "fx-row-008"
+    }
+  ],
+  "fit_training_record_ids": [
+    "fx-row-001",
+    "fx-row-003",
+    "fx-row-005",
+    "fx-row-007"
+  ],
+  "match": true,
+  "comparison_tolerance": "exact categorical equality; zero mismatched labels",
+  "saved_pipeline_centroids": {
+    "0": 1.0,
+    "1": 5.0
+  }
+}
