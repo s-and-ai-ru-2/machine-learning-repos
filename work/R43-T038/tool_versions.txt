@@ -1,0 +1,7 @@
+Python: Python 3.14.7
+Platform: Darwin 27.2.0 arm64
+NumPy: unavailable (standard-library implementation)
+scikit-learn: unavailable (standard-library implementation)
+Fixed seed: 42
+Offline: yes
+CPU-only: yes

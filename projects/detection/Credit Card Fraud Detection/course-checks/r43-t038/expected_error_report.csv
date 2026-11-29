@@ -1,0 +1,9 @@
+record_id,expected_value,predicted_value,reason_category
+ccf-001,0,0,correct
+ccf-002,0,0,correct
+ccf-003,0,0,correct
+ccf-004,0,0,correct
+ccf-005,1,1,correct
+ccf-006,1,0,false_negative
+ccf-007,1,1,correct
+ccf-008,1,1,correct
