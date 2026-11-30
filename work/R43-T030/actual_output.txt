@@ -1,0 +1,32 @@
+SYNTHETIC DATA - pipeline verification only, not real-world performance.
+seed: 42 (no randomness is used)
+fit: nearest-centroid on train rows only (r01 r02 r05 r06), 0 training steps
+saved file: config.json (plain JSON, schema_version 1)
+weights: [4.0, 0.0] bias: -10.0
+tolerance: 1e-09
+split: train=4 val=2 test=2
+
+record_id,split,score_before_save,score_after_load,label_before,label_after
+r01,train,-10.0,-10.0,0,0
+r02,train,-6.0,-6.0,0,0
+r03,val,-2.0,-2.0,0,0
+r04,test,2.0,2.0,1,1
+r05,train,6.0,6.0,1,1
+r06,train,10.0,10.0,1,1
+r07,val,14.0,14.0,1,1
+r08,test,18.0,18.0,1,1
+
+max abs score difference: 0.0
+labels identical: yes
+within tolerance: yes
+
+rejected clearly (no silent fallback):
+schema_version_mismatch: rejected: schema version mismatch: expected 1, got 2
+missing_key: rejected: missing key in saved pipeline: weights
+feature_names_mismatch: rejected: feature_names mismatch: expected ['x1', 'x2'], got ['x1', 'x3']
+bad_weights: rejected: weights must be a list of 2 numbers
+invalid_json: rejected: saved pipeline is not valid JSON
+predict_missing_field: rejected: missing field: x2
+predict_unexpected_field: rejected: unexpected field: label
+predict_not_a_number: rejected: field x1 must be a number
+predict_duplicate_id: rejected: duplicate record_id: r01

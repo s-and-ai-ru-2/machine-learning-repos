@@ -1,0 +1,19 @@
+test_bias (test_pipeline.TestPipeline.test_bias) ... ok
+test_expected_scores (test_pipeline.TestPipeline.test_expected_scores) ... ok
+test_fixture_count (test_pipeline.TestPipeline.test_fixture_count) ... ok
+test_invalid_prediction_inputs (test_pipeline.TestPipeline.test_invalid_prediction_inputs) ... ok
+test_invalid_saved_models (test_pipeline.TestPipeline.test_invalid_saved_models) ... ok
+test_labels_identical (test_pipeline.TestPipeline.test_labels_identical) ... ok
+test_prediction_count (test_pipeline.TestPipeline.test_prediction_count) ... ok
+test_record_ids (test_pipeline.TestPipeline.test_record_ids) ... ok
+test_schema_version (test_pipeline.TestPipeline.test_schema_version) ... ok
+test_score_difference (test_pipeline.TestPipeline.test_score_difference) ... ok
+test_seed (test_pipeline.TestPipeline.test_seed) ... ok
+test_split_sizes (test_pipeline.TestPipeline.test_split_sizes) ... ok
+test_training_steps (test_pipeline.TestPipeline.test_training_steps) ... ok
+test_weights (test_pipeline.TestPipeline.test_weights) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.006s
+
+OK
