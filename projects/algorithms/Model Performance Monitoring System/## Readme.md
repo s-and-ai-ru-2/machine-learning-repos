@@ -44,3 +44,6 @@ Update the email credentials (sender_email, receiver_email, password) in Model_P
 - Periodically run the Model_Performance_Monitoring_System.ipynb script to evaluate model performance and send alerts if necessary.
 Example
 - **An example dataset and code implementation are provided in the Model_Performance_Monitoring_System.ipynb script for reference. Customize the script according to your specific model and data.**
+## Course check R43-T028 (synthetic error-analysis report)
+
+A small error-analysis report on an 8-row SYNTHETIC fixture (pipeline verification only, not real-world performance): [course-checks/r43-t028](course-checks/r43-t028/README.md).

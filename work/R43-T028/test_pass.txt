@@ -1,0 +1,18 @@
+test_aggregate_counts_match_detailed_rows (test_pipeline.TestErrorAnalysis.test_aggregate_counts_match_detailed_rows) ... ok
+test_correct_predictions_are_not_in_report (test_pipeline.TestErrorAnalysis.test_correct_predictions_are_not_in_report) ... ok
+test_fixture_schema_and_values (test_pipeline.TestErrorAnalysis.test_fixture_schema_and_values) ... ok
+test_injected_wrong_prediction_is_in_report (test_pipeline.TestErrorAnalysis.test_injected_wrong_prediction_is_in_report) ... ok
+test_injection_equal_to_truth_is_not_an_error (test_pipeline.TestErrorAnalysis.test_injection_equal_to_truth_is_not_an_error) ... ok
+test_injection_on_another_record_uses_that_record_id (test_pipeline.TestErrorAnalysis.test_injection_on_another_record_uses_that_record_id) ... ok
+test_main_prints_report_and_returns_zero (test_pipeline.TestErrorAnalysis.test_main_prints_report_and_returns_zero) ... ok
+test_report_text (test_pipeline.TestErrorAnalysis.test_report_text) ... ok
+test_rule_alone_makes_no_errors (test_pipeline.TestErrorAnalysis.test_rule_alone_makes_no_errors) ... ok
+test_split_is_fixed_and_disjoint (test_pipeline.TestErrorAnalysis.test_split_is_fixed_and_disjoint) ... ok
+test_split_is_stratified (test_pipeline.TestErrorAnalysis.test_split_is_stratified) ... ok
+test_stable_record_and_group_ids (test_pipeline.TestErrorAnalysis.test_stable_record_and_group_ids) ... ok
+test_unknown_record_id_raises (test_pipeline.TestErrorAnalysis.test_unknown_record_id_raises) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.001s
+
+OK
