@@ -1,0 +1,8 @@
+test_baseline_uses_only_training_labels (test_pipeline.TestVideoTamperingBaseline.test_baseline_uses_only_training_labels) ... ok
+test_literal_synthetic_fixture_and_held_out_evaluation (test_pipeline.TestVideoTamperingBaseline.test_literal_synthetic_fixture_and_held_out_evaluation) ... ok
+test_unfit_or_empty_or_overlapping_eval_fails (test_pipeline.TestVideoTamperingBaseline.test_unfit_or_empty_or_overlapping_eval_fails) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.000s
+
+OK
