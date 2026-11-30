@@ -1,0 +1,8 @@
+test_contamination_feature_order_label_and_missing_policies_rejected (test_pipeline.TestBloodGlucosePreprocessingContract.test_contamination_feature_order_label_and_missing_policies_rejected) ... ok
+test_literal_fixture_output_values_dtype_and_shape (test_pipeline.TestBloodGlucosePreprocessingContract.test_literal_fixture_output_values_dtype_and_shape) ... ok
+test_transform_cannot_fit_on_held_out_input (test_pipeline.TestBloodGlucosePreprocessingContract.test_transform_cannot_fit_on_held_out_input) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.000s
+
+OK
