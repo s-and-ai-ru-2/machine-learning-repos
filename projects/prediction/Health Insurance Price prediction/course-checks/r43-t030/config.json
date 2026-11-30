@@ -1,0 +1,26 @@
+{
+  "bias": -10.0,
+  "decision_threshold": 0.0,
+  "feature_names": [
+    "x1",
+    "x2"
+  ],
+  "fit": {
+    "method": "nearest-centroid on train rows only",
+    "seed": 42,
+    "train_ids": [
+      "r01",
+      "r02",
+      "r05",
+      "r06"
+    ],
+    "training_steps": 0
+  },
+  "format": "r43-t030-linear-pipeline",
+  "note": "SYNTHETIC DATA - pipeline verification only, not real-world performance.",
+  "schema_version": 1,
+  "weights": [
+    4.0,
+    0.0
+  ]
+}

@@ -139,3 +139,9 @@ https://github.com/RajKhanke/machine-learning-repos/assets/137288727/d20733aa-3c
 
 
 
+
+## Course Check - R43-T030
+
+[Pipeline Save and Load Verification](course-checks/r43-t030/README.md)
+
+SYNTHETIC DATA - pipeline verification only.
