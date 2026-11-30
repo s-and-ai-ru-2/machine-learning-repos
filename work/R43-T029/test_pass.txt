@@ -1,0 +1,24 @@
+test_alignment_is_needed (test_pipeline.TestRobustness.test_alignment_is_needed) ... ok
+test_documented_predictions (test_pipeline.TestRobustness.test_documented_predictions) ... ok
+test_duplicate_id_is_rejected (test_pipeline.TestRobustness.test_duplicate_id_is_rejected) ... ok
+test_fixture_schema_and_values (test_pipeline.TestRobustness.test_fixture_schema_and_values) ... ok
+test_main_prints_report_and_returns_zero (test_pipeline.TestRobustness.test_main_prints_report_and_returns_zero) ... ok
+test_missing_field_is_rejected (test_pipeline.TestRobustness.test_missing_field_is_rejected) ... ok
+test_missing_value_is_rejected (test_pipeline.TestRobustness.test_missing_value_is_rejected) ... ok
+test_one_bad_record_rejects_whole_batch (test_pipeline.TestRobustness.test_one_bad_record_rejects_whole_batch) ... ok
+test_predict_does_not_change_input (test_pipeline.TestRobustness.test_predict_does_not_change_input) ... ok
+test_reorder_with_wrong_ids_is_rejected (test_pipeline.TestRobustness.test_reorder_with_wrong_ids_is_rejected) ... ok
+test_reordered_predictions_match_after_id_alignment (test_pipeline.TestRobustness.test_reordered_predictions_match_after_id_alignment) ... ok
+test_reordered_rows_have_new_order_and_same_ids (test_pipeline.TestRobustness.test_reordered_rows_have_new_order_and_same_ids) ... ok
+test_report_text (test_pipeline.TestRobustness.test_report_text) ... ok
+test_reversed_order_matches_after_id_alignment (test_pipeline.TestRobustness.test_reversed_order_matches_after_id_alignment) ... ok
+test_shape_mismatch_is_rejected (test_pipeline.TestRobustness.test_shape_mismatch_is_rejected) ... ok
+test_split_is_fixed_and_disjoint (test_pipeline.TestRobustness.test_split_is_fixed_and_disjoint) ... ok
+test_split_is_stratified (test_pipeline.TestRobustness.test_split_is_stratified) ... ok
+test_stable_record_and_group_ids (test_pipeline.TestRobustness.test_stable_record_and_group_ids) ... ok
+test_unseen_token_is_rejected (test_pipeline.TestRobustness.test_unseen_token_is_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 19 tests in 0.001s
+
+OK
