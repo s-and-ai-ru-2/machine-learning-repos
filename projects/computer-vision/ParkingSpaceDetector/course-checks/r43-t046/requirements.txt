@@ -1,0 +1,4 @@
+# Bounded CPU Smoke Run Dependencies
+# Task ID: R43-T046
+# Python >= 3.8
+numpy>=1.20.0,<=2.4.6

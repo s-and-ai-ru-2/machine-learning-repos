@@ -1,0 +1,9 @@
+record_id,group_id,x1,x2,label,split
+rec_001,grp_01,0,1,0,train
+rec_002,grp_02,1,1,0,train
+rec_003,grp_03,2,1,0,val
+rec_004,grp_04,3,1,0,test
+rec_005,grp_05,4,1,1,train
+rec_006,grp_06,5,1,1,train
+rec_007,grp_07,6,1,1,val
+rec_008,grp_08,7,1,1,test

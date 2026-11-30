@@ -1,0 +1,25 @@
+test_execution_stays_within_limits (test_pipeline.TestSmokeRunPipeline.test_execution_stays_within_limits)
+Verify sample count, training epochs, and step counts respect bounded limits. ... ok
+test_finite_outputs_and_loss (test_pipeline.TestSmokeRunPipeline.test_finite_outputs_and_loss)
+Verify all outputs, metrics, and parameters are finite and non-NaN. ... ok
+test_invalid_input_handling (test_pipeline.TestSmokeRunPipeline.test_invalid_input_handling)
+Verify that improper fixtures or exceeding limits raise descriptive ValueErrors. ... ok
+test_partition_leakage_detection (test_pipeline.TestSmokeRunPipeline.test_partition_leakage_detection)
+Verify split_data detects and rejects partition leakage. ... ok
+test_pipeline_run_success (test_pipeline.TestSmokeRunPipeline.test_pipeline_run_success)
+Verify standard pipeline execution succeeds and returns expected keys. ... ok
+test_prediction_shapes (test_pipeline.TestSmokeRunPipeline.test_prediction_shapes)
+Verify prediction arrays strictly adhere to expected shapes. ... ok
+test_reproducibility (test_pipeline.TestSmokeRunPipeline.test_reproducibility)
+Verify pipeline execution is strictly deterministic for identical random seeds. ... ok
+test_split_separation_and_no_leakage (test_pipeline.TestSmokeRunPipeline.test_split_separation_and_no_leakage)
+Verify explicit train/val/test separation with zero record or group leakage. ... ok
+test_stratified_split_balance (test_pipeline.TestSmokeRunPipeline.test_stratified_split_balance)
+Verify each partition contains both classes (stratified balance). ... ok
+test_synthetic_fixture_exact_values (test_pipeline.TestSmokeRunPipeline.test_synthetic_fixture_exact_values)
+Verify the synthetic fixture matches the exact required values. ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.010s
+
+OK

@@ -11,6 +11,7 @@ This project allows users to detect available parking spaces in a video feed. Th
 - [Usage](#usage)
 - [How to Load Your Own Video](#how-to-load-your-own-video)
 - [Screenshots](#screenshots)
+- [Automated Smoke Tests (Course Checks)](#automated-smoke-tests-course-checks)
 
 ## Features
 - Manually select parking spaces by clicking on the video frame.
@@ -89,3 +90,13 @@ Below are screenshots from `CarParkPos.py` to demonstrate how parking spaces can
 - **Detecting Available Spaces**:
 Detecting available spaces in real-time by analyzing pixel changes in the predefined parking regions to determine occupancy status.
 ![Detecting available spaces](https://github.com/ananas304/machine-learning-repos/blob/main/OpenCV%20Projects/ParkingSpaceDetector/empty%20space%20detection.png)
+
+## Automated Smoke Tests (Course Checks)
+
+For automated continuous integration and pipeline verification, an isolated bounded CPU smoke test is provided in [`course-checks/r43-t046/`](course-checks/r43-t046/README.md).
+
+Run unit tests via:
+```bash
+python3 -m unittest discover -s projects/computer-vision/ParkingSpaceDetector/course-checks/r43-t046 -p "test_*.py"
+```
+

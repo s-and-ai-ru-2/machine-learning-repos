@@ -1,0 +1,68 @@
+{
+  "task_id": "R43-T046",
+  "comparisons": [
+    {
+      "metric": "sample_count",
+      "expected": 8,
+      "actual": 8,
+      "status": "MATCH"
+    },
+    {
+      "metric": "training_steps_recorded",
+      "expected_max": 20,
+      "actual": 4,
+      "status": "PASS (Within bounds)"
+    },
+    {
+      "metric": "train_prediction_shape",
+      "expected": [
+        4
+      ],
+      "actual": [
+        4
+      ],
+      "status": "MATCH"
+    },
+    {
+      "metric": "val_prediction_shape",
+      "expected": [
+        2
+      ],
+      "actual": [
+        2
+      ],
+      "status": "MATCH"
+    },
+    {
+      "metric": "test_prediction_shape",
+      "expected": [
+        2
+      ],
+      "actual": [
+        2
+      ],
+      "status": "MATCH"
+    },
+    {
+      "metric": "losses_finite",
+      "expected": true,
+      "actual": true,
+      "status": "MATCH"
+    },
+    {
+      "metric": "train_loss",
+      "actual": 0.5486520330854014,
+      "status": "COMPUTED"
+    },
+    {
+      "metric": "val_loss",
+      "actual": 0.588347699650471,
+      "status": "COMPUTED"
+    },
+    {
+      "metric": "test_loss",
+      "actual": 0.6251565325292897,
+      "status": "COMPUTED"
+    }
+  ]
+}
