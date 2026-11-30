@@ -1,0 +1,19 @@
+SYNTHETIC DATA - pipeline verification only, not real-world performance.
+seed: 42 (no randomness is used)
+rule: predict 1 if x1 >= 3.5, else 0 (fixed rule, 0 training steps)
+property: reordering rows keeps the same predictions after ID alignment
+split: train=4 val=2 test=2
+
+original order:  r01 r02 r03 r04 r05 r06 r07 r08
+reordered order: r08 r03 r06 r01 r07 r02 r05 r04
+original predictions by id:  r01=0 r02=0 r03=0 r04=0 r05=1 r06=1 r07=1 r08=1
+reordered predictions by id: r01=0 r02=0 r03=0 r04=0 r05=1 r06=1 r07=1 r08=1
+same after ID alignment: yes
+
+unsupported inputs (no fallback; each is rejected):
+missing_field: rejected: missing field: features
+missing_value: rejected: missing value in features
+shape_mismatch_short: rejected: shape mismatch: expected 2 features, got 1
+shape_mismatch_long: rejected: shape mismatch: expected 2 features, got 3
+unseen_token: rejected: non-numeric value in features
+duplicate_id: rejected: duplicate record_id: r01
