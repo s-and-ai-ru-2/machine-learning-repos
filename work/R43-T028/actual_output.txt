@@ -1,0 +1,16 @@
+SYNTHETIC DATA - pipeline verification only, not real-world performance.
+seed: 42 (no randomness is used)
+rule: predict 1 if x1 >= 3.5, else 0 (fixed rule, 0 training steps)
+injected fault: r04 forced to predict 1
+rows evaluated: 8
+split: train=4 val=2 test=2
+
+record_id,split,expected,predicted,reason_category
+r04,test,0,1,injected_fault
+
+total errors: 1
+correct predictions: 7
+errors by reason_category:
+  injected_fault: 1
+  false_positive: 0
+  false_negative: 0
