@@ -1,0 +1,6 @@
+SYNTHETIC DATA - pipeline verification only, not real performance
+steps: 20
+first/last train loss: 0.6758532798003077 0.5288108004362527
+val loss: 0.5422826865088584
+test predictions: [1, 1]
+split sizes: {'train': 4, 'val': 2, 'test': 2}

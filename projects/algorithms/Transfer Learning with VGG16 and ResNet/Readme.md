@@ -78,3 +78,6 @@ The notebook includes code to visualize the training process and compare the per
 ## Conclusion
 
 This project demonstrates the power of transfer learning using pre-trained models like VGG16 for image classification and feature extraction. By leveraging the knowledge from large datasets, we can achieve better performance with less data and reduced training time. The detailed Jupyter notebook provides an interactive learning experience, helping users understand and implement these advanced techniques in their projects.
+## Course check (R43-T026)
+
+See [course-checks/r43-t026](course-checks/r43-t026/README.md): a bounded CPU smoke run on synthetic data (pipeline verification only).
