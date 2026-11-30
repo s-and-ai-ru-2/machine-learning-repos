@@ -1,0 +1,26 @@
+test_contradictory_feature_order_rejected (test_pipeline.TestConfig.test_contradictory_feature_order_rejected) ... ok
+test_contradictory_split_rejected (test_pipeline.TestConfig.test_contradictory_split_rejected) ... ok
+test_expected_test_split_ids (test_pipeline.TestConfig.test_expected_test_split_ids) ... ok
+test_missing_field_rejected (test_pipeline.TestConfig.test_missing_field_rejected) ... ok
+test_shipped_config_file_is_valid_and_matches_default (test_pipeline.TestConfig.test_shipped_config_file_is_valid_and_matches_default) ... ok
+test_split_is_stratified_and_separate (test_pipeline.TestConfig.test_split_is_stratified_and_separate) ... ok
+test_too_many_steps_rejected (test_pipeline.TestConfig.test_too_many_steps_rejected) ... ok
+test_unknown_algorithm_field_rejected (test_pipeline.TestConfig.test_unknown_algorithm_field_rejected) ... ok
+test_unknown_record_id_rejected (test_pipeline.TestConfig.test_unknown_record_id_rejected) ... ok
+test_unknown_top_level_field_rejected (test_pipeline.TestConfig.test_unknown_top_level_field_rejected) ... ok
+test_wrong_schema_version_rejected (test_pipeline.TestConfig.test_wrong_schema_version_rejected) ... ok
+test_environment_versions_recorded (test_pipeline.TestEnvironment.test_environment_versions_recorded) ... ok
+test_fixture_matches_spec (test_pipeline.TestFixture.test_fixture_matches_spec) ... ok
+test_correct_shape_accepted (test_pipeline.TestInputShape.test_correct_shape_accepted) ... ok
+test_non_list_input_rejected (test_pipeline.TestInputShape.test_non_list_input_rejected) ... ok
+test_too_few_features_rejected (test_pipeline.TestInputShape.test_too_few_features_rejected) ... ok
+test_too_many_features_rejected (test_pipeline.TestInputShape.test_too_many_features_rejected) ... ok
+test_different_seed_changes_probabilities (test_pipeline.TestReproducibility.test_different_seed_changes_probabilities) ... ok
+test_outputs_are_finite_and_step_count_recorded (test_pipeline.TestReproducibility.test_outputs_are_finite_and_step_count_recorded) ... ok
+test_prediction_shape (test_pipeline.TestReproducibility.test_prediction_shape) ... ok
+test_reloaded_config_gives_same_split_and_predictions (test_pipeline.TestReproducibility.test_reloaded_config_gives_same_split_and_predictions) ... ok
+
+----------------------------------------------------------------------
+Ran 21 tests in 0.019s
+
+OK

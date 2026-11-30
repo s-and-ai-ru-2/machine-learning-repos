@@ -75,3 +75,7 @@ SVM - 96%
 RandomForestClassifier - 93.058%
 
 LogisticRegression - 95%
+
+## Course check (R43-T027)
+
+See [course-checks/r43-t027](course-checks/r43-t027/README.md): a reproducible-configuration check on synthetic data (pipeline verification only).

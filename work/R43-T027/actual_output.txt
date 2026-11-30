@@ -1,0 +1,7 @@
+SYNTHETIC DATA - pipeline verification only, not real performance
+config: {"algorithm": {"learning_rate": 0.5, "max_steps": 20, "name": "logistic_regression"}, "feature_order": ["x1", "x2"], "schema_version": 1, "seed": 27, "split": {"test": ["r04", "r08"], "train": ["r01", "r02", "r05", "r06"], "val": ["r03", "r07"]}}
+split ids: {'train': ['r01', 'r02', 'r05', 'r06'], 'val': ['r03', 'r07'], 'test': ['r04', 'r08']}
+steps: 20
+train loss: 0.5322119837560225
+test predictions: [1, 1]
+environment: {"dependencies": "none (standard library only)", "executable": "python3", "implementation": "CPython", "platform": "macOS-27.2-arm64-arm-64bit-Mach-O", "python": "3.14.7"}

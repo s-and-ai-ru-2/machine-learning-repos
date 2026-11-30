@@ -1,0 +1,29 @@
+{
+  "algorithm": {
+    "learning_rate": 0.5,
+    "max_steps": 20,
+    "name": "logistic_regression"
+  },
+  "feature_order": [
+    "x1",
+    "x2"
+  ],
+  "schema_version": 1,
+  "seed": 27,
+  "split": {
+    "test": [
+      "r04",
+      "r08"
+    ],
+    "train": [
+      "r01",
+      "r02",
+      "r05",
+      "r06"
+    ],
+    "val": [
+      "r03",
+      "r07"
+    ]
+  }
+}
