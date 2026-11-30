@@ -1,0 +1,17 @@
+test_fixture_matches_spec (test_pipeline.TestFixture.test_fixture_matches_spec) ... ok
+test_ids_are_unique (test_pipeline.TestFixture.test_ids_are_unique) ... ok
+test_expected_test_labels (test_pipeline.TestSplit.test_expected_test_labels) ... ok
+test_missing_record_fails (test_pipeline.TestSplit.test_missing_record_fails) ... ok
+test_split_has_no_overlap_and_covers_all_rows (test_pipeline.TestSplit.test_split_has_no_overlap_and_covers_all_rows) ... ok
+test_split_is_stratified (test_pipeline.TestSplit.test_split_is_stratified) ... ok
+test_losses_are_finite (test_pipeline.TestTraining.test_losses_are_finite) ... ok
+test_prediction_shape (test_pipeline.TestTraining.test_prediction_shape) ... ok
+test_same_seed_same_result (test_pipeline.TestTraining.test_same_seed_same_result) ... ok
+test_step_count_recorded_and_bounded (test_pipeline.TestTraining.test_step_count_recorded_and_bounded) ... ok
+test_too_many_steps_rejected (test_pipeline.TestTraining.test_too_many_steps_rejected) ... ok
+test_training_loss_goes_down (test_pipeline.TestTraining.test_training_loss_goes_down) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.002s
+
+OK
