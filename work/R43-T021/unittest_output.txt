@@ -1,0 +1,47 @@
+$ python3 --version
+Python 3.9.6
+
+$ python3 -m unittest discover -s projects/prediction/Grade_Prediction/course-checks/r43-t021 -p "test_*.py" -v
+test_duplicate_record_id_fails_without_silent_drop (test_pipeline.TestGradePredictionSchemaContract) ... ok
+test_fixed_stratified_split_is_deterministic_and_disjoint (test_pipeline.TestGradePredictionSchemaContract) ... ok
+test_malformed_numeric_text_and_tensor_data_fail_with_reasons (test_pipeline.TestGradePredictionSchemaContract) ... ok
+test_missing_record_id_and_group_id_fail_without_silent_drop (test_pipeline.TestGradePredictionSchemaContract) ... ok
+test_pipeline_verification_concrete_expected_result (test_pipeline.TestGradePredictionSchemaContract) ... ok
+test_valid_synthetic_fixture_passes_and_matches_literal_values (test_pipeline.TestGradePredictionSchemaContract) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.001s
+
+OK
+exit_code=0
+
+$ python3 projects/prediction/Grade_Prediction/course-checks/r43-t021/pipeline.py
+{
+  "verification_scope": "synthetic_pipeline_verification_only",
+  "not_real_world_performance": true,
+  "seed": 43021,
+  "total_records": 8,
+  "validation_passed": true,
+  "split_record_ids": {
+    "train": [
+      "syn-003",
+      "syn-004",
+      "syn-005",
+      "syn-007"
+    ],
+    "validation": [
+      "syn-002",
+      "syn-006"
+    ],
+    "test": [
+      "syn-001",
+      "syn-008"
+    ]
+  },
+  "threshold_x1": 3.5,
+  "split_accuracy": {
+    "train": 1.0,
+    "validation": 1.0,
+    "test": 1.0
+  }
+}
