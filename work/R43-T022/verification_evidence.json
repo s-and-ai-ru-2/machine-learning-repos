@@ -1,0 +1,115 @@
+{
+  "task_id": "R43-T022",
+  "student": "Yatendra (2601010405)",
+  "pipeline_verification_only": true,
+  "python_version": "3.14.7",
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "inputs": {
+    "dataset_type": "synthetic_pipeline_verification",
+    "is_real_dataset": false,
+    "notice": "SYNTHETIC PIPELINE VERIFICATION ONLY: These eight rows are deterministic test fixtures and are NOT observations from the named real dataset.",
+    "schema": [
+      "record_id",
+      "group_id",
+      "x1",
+      "x2",
+      "label"
+    ],
+    "seed": 43022,
+    "rows": [
+      {
+        "record_id": "syn-001",
+        "group_id": "grp-01",
+        "x1": 0,
+        "x2": 1,
+        "label": 0
+      },
+      {
+        "record_id": "syn-002",
+        "group_id": "grp-02",
+        "x1": 1,
+        "x2": 1,
+        "label": 0
+      },
+      {
+        "record_id": "syn-003",
+        "group_id": "grp-03",
+        "x1": 2,
+        "x2": 1,
+        "label": 0
+      },
+      {
+        "record_id": "syn-004",
+        "group_id": "grp-04",
+        "x1": 3,
+        "x2": 1,
+        "label": 0
+      },
+      {
+        "record_id": "syn-005",
+        "group_id": "grp-01",
+        "x1": 4,
+        "x2": 1,
+        "label": 1
+      },
+      {
+        "record_id": "syn-006",
+        "group_id": "grp-02",
+        "x1": 5,
+        "x2": 1,
+        "label": 1
+      },
+      {
+        "record_id": "syn-007",
+        "group_id": "grp-03",
+        "x1": 6,
+        "x2": 1,
+        "label": 1
+      },
+      {
+        "record_id": "syn-008",
+        "group_id": "grp-04",
+        "x1": 7,
+        "x2": 1,
+        "label": 1
+      }
+    ]
+  },
+  "expected_splits": {
+    "train": [
+      "syn-001",
+      "syn-003",
+      "syn-005",
+      "syn-007"
+    ],
+    "validation": [
+      "syn-004",
+      "syn-008"
+    ],
+    "test": [
+      "syn-002",
+      "syn-006"
+    ]
+  },
+  "actual_manifest": {
+    "pipeline_verification_only": true,
+    "seed": 43022,
+    "time_key": null,
+    "splits": {
+      "train": [
+        "syn-001",
+        "syn-003",
+        "syn-005",
+        "syn-007"
+      ],
+      "validation": [
+        "syn-004",
+        "syn-008"
+      ],
+      "test": [
+        "syn-002",
+        "syn-006"
+      ]
+    }
+  }
+}

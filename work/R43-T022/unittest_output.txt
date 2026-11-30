@@ -1,0 +1,10 @@
+test_chronological_time_series_split_and_leakage_rejection (test_pipeline.TestPreprocessingSplitManifest.test_chronological_time_series_split_and_leakage_rejection) ... ok
+test_duplicate_input_record_id_rejected (test_pipeline.TestPreprocessingSplitManifest.test_duplicate_input_record_id_rejected) ... ok
+test_literal_synthetic_fixture_and_deterministic_manifest (test_pipeline.TestPreprocessingSplitManifest.test_literal_synthetic_fixture_and_deterministic_manifest) ... ok
+test_overlapping_group_ids_rejected (test_pipeline.TestPreprocessingSplitManifest.test_overlapping_group_ids_rejected) ... ok
+test_overlapping_record_ids_rejected (test_pipeline.TestPreprocessingSplitManifest.test_overlapping_record_ids_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.001s
+
+OK
