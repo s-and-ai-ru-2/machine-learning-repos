@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "component": "projects/prediction/Grade_Prediction/course-checks/r43-t021",
+    "synthetic_only": true,
+    "not_real_dataset": true,
+    "verification_scope": "synthetic_pipeline_verification_only",
+    "note": "Eight synthetic rows for offline CPU-only schema contract and pipeline verification. These are NOT observations from the Kaggle Students Performance in Exams dataset (grades.csv) and do not represent real-world or clinical performance.",
+    "schema": ["record_id", "group_id", "x1", "x2", "label"],
+    "split_seed": 43021
+  },
+  "records": [
+    {"record_id": "syn-001", "group_id": "grp-01", "x1": 0, "x2": 1, "label": 0},
+    {"record_id": "syn-002", "group_id": "grp-01", "x1": 1, "x2": 1, "label": 0},
+    {"record_id": "syn-003", "group_id": "grp-02", "x1": 2, "x2": 1, "label": 0},
+    {"record_id": "syn-004", "group_id": "grp-02", "x1": 3, "x2": 1, "label": 0},
+    {"record_id": "syn-005", "group_id": "grp-03", "x1": 4, "x2": 1, "label": 1},
+    {"record_id": "syn-006", "group_id": "grp-03", "x1": 5, "x2": 1, "label": 1},
+    {"record_id": "syn-007", "group_id": "grp-04", "x1": 6, "x2": 1, "label": 1},
+    {"record_id": "syn-008", "group_id": "grp-04", "x1": 7, "x2": 1, "label": 1}
+  ]
+}

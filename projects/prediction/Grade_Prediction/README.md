@@ -18,3 +18,9 @@ To install the necessary packages, run:
 
 ```bash
 pip install pandas scikit-learn matplotlib
+```
+
+## Course Checks
+
+- [R43-T021: Dataset Contract & Schema Validator](./course-checks/r43-t021/README.md) — Offline CPU-only schema validator (`record_id`, `group_id`, `x1`, `x2`, `label`), explicit failure reporting, and fixed stratified split verification on an 8-row synthetic fixture.
+

@@ -1,0 +1,57 @@
+{
+  "task_id": "R43-T021",
+  "component": "projects/prediction/Grade_Prediction/course-checks/r43-t021",
+  "verification_scope": "synthetic_pipeline_verification_only",
+  "not_real_world_performance": true,
+  "tool_versions": {
+    "python": "3.9.6",
+    "dependencies": "standard-library-only (json, math, random, dataclasses, pathlib, typing, unittest)"
+  },
+  "command": "python3 -m unittest discover -s projects/prediction/Grade_Prediction/course-checks/r43-t021 -p \"test_*.py\" -v",
+  "inputs": {
+    "fixture_path": "projects/prediction/Grade_Prediction/course-checks/r43-t021/fixture.json",
+    "row_count": 8,
+    "x1": [0, 1, 2, 3, 4, 5, 6, 7],
+    "x2": [1, 1, 1, 1, 1, 1, 1, 1],
+    "label": [0, 0, 0, 0, 1, 1, 1, 1],
+    "seed": 43021
+  },
+  "expected_vs_actual": {
+    "unittest_exit_code": {
+      "expected": 0,
+      "actual": 0
+    },
+    "test_count": {
+      "expected_min": 1,
+      "actual": 6
+    },
+    "validation_passed": {
+      "expected": true,
+      "actual": true
+    },
+    "split_record_ids": {
+      "expected": {
+        "train": ["syn-003", "syn-004", "syn-005", "syn-007"],
+        "validation": ["syn-002", "syn-006"],
+        "test": ["syn-001", "syn-008"]
+      },
+      "actual": {
+        "train": ["syn-003", "syn-004", "syn-005", "syn-007"],
+        "validation": ["syn-002", "syn-006"],
+        "test": ["syn-001", "syn-008"]
+      }
+    },
+    "threshold_x1": {
+      "expected": 3.5,
+      "actual": 3.5
+    },
+    "split_accuracy": {
+      "expected": {"train": 1.0, "validation": 1.0, "test": 1.0},
+      "actual": {"train": 1.0, "validation": 1.0, "test": 1.0}
+    },
+    "deliberate_mismatch_exit_code": {
+      "expected": 1,
+      "actual": 1
+    }
+  }
+}
