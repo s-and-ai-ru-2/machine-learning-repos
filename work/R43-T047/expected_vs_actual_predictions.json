@@ -1,0 +1,66 @@
+{
+  "task_id": "R43-T047",
+  "original_predictions": {
+    "train_pred_labels": [
+      0,
+      1,
+      1,
+      1
+    ],
+    "train_pred_probs": [
+      0.4985869947638008,
+      0.5458749733035607,
+      0.6798376398756875,
+      0.7196437560151893
+    ],
+    "val_pred_labels": [
+      1,
+      1
+    ],
+    "val_pred_probs": [
+      0.5923495532398794,
+      0.7562750249303638
+    ],
+    "test_pred_labels": [
+      1,
+      1
+    ],
+    "test_pred_probs": [
+      0.6372287700530648,
+      0.7895199305075474
+    ]
+  },
+  "reloaded_predictions": {
+    "train_pred_labels": [
+      0,
+      1,
+      1,
+      1
+    ],
+    "train_pred_probs": [
+      0.4985869947638008,
+      0.5458749733035607,
+      0.6798376398756875,
+      0.7196437560151893
+    ],
+    "val_pred_labels": [
+      1,
+      1
+    ],
+    "val_pred_probs": [
+      0.5923495532398794,
+      0.7562750249303638
+    ],
+    "test_pred_labels": [
+      1,
+      1
+    ],
+    "test_pred_probs": [
+      0.6372287700530648,
+      0.7895199305075474
+    ]
+  },
+  "predictions_match": true,
+  "losses_match": true,
+  "parameters_match": true
+}

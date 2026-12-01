@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0.0",
+  "seed": 42,
+  "feature_order": [
+    "x1",
+    "x2"
+  ],
+  "target_column": "label",
+  "split_ids": {
+    "train": [
+      "rec_001",
+      "rec_002",
+      "rec_005",
+      "rec_006"
+    ],
+    "validation": [
+      "rec_003",
+      "rec_007"
+    ],
+    "test": [
+      "rec_004",
+      "rec_008"
+    ]
+  },
+  "algorithm": {
+    "name": "logistic_regression",
+    "parameters": {
+      "learning_rate": 0.05,
+      "max_epochs": 1,
+      "max_steps": 20
+    }
+  },
+  "preprocessing": {
+    "scaling": "none",
+    "imputation": "none"
+  },
+  "environment": {
+    "python_version": "3.14.6",
+    "dependencies": {
+      "numpy": "2.4.6"
+    }
+  }
+}

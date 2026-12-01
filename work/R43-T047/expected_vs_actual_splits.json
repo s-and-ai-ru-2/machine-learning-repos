@@ -1,0 +1,36 @@
+{
+  "task_id": "R43-T047",
+  "expected_splits": {
+    "train": [
+      "rec_001",
+      "rec_002",
+      "rec_005",
+      "rec_006"
+    ],
+    "validation": [
+      "rec_003",
+      "rec_007"
+    ],
+    "test": [
+      "rec_004",
+      "rec_008"
+    ]
+  },
+  "actual_reconstructed_splits": {
+    "train": [
+      "rec_001",
+      "rec_002",
+      "rec_005",
+      "rec_006"
+    ],
+    "validation": [
+      "rec_003",
+      "rec_007"
+    ],
+    "test": [
+      "rec_004",
+      "rec_008"
+    ]
+  },
+  "is_identical": true
+}

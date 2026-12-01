@@ -1,0 +1,27 @@
+test_config_serialization_and_reload (test_pipeline.TestConfigurationReproducibility.test_config_serialization_and_reload)
+Verify configuration serializes to JSON and reloads into an identical object. ... ok
+test_feature_ordering_validation (test_pipeline.TestConfigurationReproducibility.test_feature_ordering_validation)
+Verify that invalid feature orders or unknown features are rejected. ... ok
+test_fixture_exact_values_and_schema (test_pipeline.TestConfigurationReproducibility.test_fixture_exact_values_and_schema)
+Verify the synthetic fixture rows strictly match specified values. ... ok
+test_prediction_reproducibility_after_reload (test_pipeline.TestConfigurationReproducibility.test_prediction_reproducibility_after_reload)
+Verify pipeline produces identical predictions when reloaded from JSON. ... ok
+test_reject_contradictory_algorithm_settings (test_pipeline.TestConfigurationReproducibility.test_reject_contradictory_algorithm_settings)
+Verify conflicting or out-of-bound algorithm parameters raise ConfigurationError. ... ok
+test_reject_incompatible_input_shapes (test_pipeline.TestConfigurationReproducibility.test_reject_incompatible_input_shapes)
+Verify feature array dimension mismatches raise ConfigurationError. ... ok
+test_reject_invalid_or_overlapping_split_ids (test_pipeline.TestConfigurationReproducibility.test_reject_invalid_or_overlapping_split_ids)
+Verify overlapping partitions or missing record IDs raise ConfigurationError. ... ok
+test_reject_missing_required_fields (test_pipeline.TestConfigurationReproducibility.test_reject_missing_required_fields)
+Verify omitting any required top-level key raises ConfigurationError. ... ok
+test_reject_unknown_fields (test_pipeline.TestConfigurationReproducibility.test_reject_unknown_fields)
+Verify that unknown configuration keys are strictly rejected at all levels. ... ok
+test_reject_unsupported_schema_version (test_pipeline.TestConfigurationReproducibility.test_reject_unsupported_schema_version)
+Verify unsupported schema versions raise ConfigurationError. ... ok
+test_split_reconstruction_identical (test_pipeline.TestConfigurationReproducibility.test_split_reconstruction_identical)
+Verify reloaded configuration reconstructs the exact same data split. ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.009s
+
+OK

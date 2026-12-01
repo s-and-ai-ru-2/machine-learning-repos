@@ -10,6 +10,7 @@ This repository contains a machine learning model for retail price optimization.
 - [Requirements](#requirements)
 
 - [Results](#results)
+- [Automated Smoke Tests (Course Checks)](#automated-smoke-tests-course-checks)
 
 ## Project Overview
 
@@ -70,3 +71,13 @@ The model is evaluated using the following metrics:
 - **R² Score:** Measures the proportion of variance in the dependent variable that the independent variables explain.
 
 You can also visualize the results using various plots (predicted vs actual prices, error distribution).
+
+## Automated Smoke Tests (Course Checks)
+
+For automated continuous integration and configuration reproducibility verification, an isolated CPU smoke test is provided in [`course-checks/r43-t047/`](course-checks/r43-t047/README.md).
+
+Run unit tests via:
+```bash
+python3 -m unittest discover -s 'projects/prediction/Retail Price Prediction/course-checks/r43-t047' -p "test_*.py"
+```
+

@@ -1,0 +1,17 @@
+[
+  {
+    "test": "unknown_key",
+    "error": "Unknown field(s) in configuration root: ['unexpected_key']. Allowed fields are: ['algorithm', 'environment', 'feature_order', 'preprocessing', 'schema_version', 'seed', 'split_ids', 'target_column'].",
+    "rejected": true
+  },
+  {
+    "test": "overlapping_splits",
+    "error": "Split overlap detected between 'train' and 'test' partitions.",
+    "rejected": true
+  },
+  {
+    "test": "negative_learning_rate",
+    "error": "learning_rate must be a positive finite float, got -1.0.",
+    "rejected": true
+  }
+]
