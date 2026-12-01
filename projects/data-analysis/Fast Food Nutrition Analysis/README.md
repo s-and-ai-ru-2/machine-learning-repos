@@ -14,6 +14,15 @@ Attributes include: Calories, Calories from Fat, Total Fat, Saturated Fat, Trans
 
 Analysis is done on the given data and a Menu Recommendation Model is built using Machine Learning
 
+## Automated Smoke Tests (Course Checks)
+
+For automated continuous integration and saved-pipeline interface verification, an isolated CPU smoke test is provided in [`course-checks/r43-t050/`](course-checks/r43-t050/README.md).
+
+Run unit tests via:
+```bash
+python3 -m unittest discover -s 'projects/data-analysis/Fast Food Nutrition Analysis/course-checks/r43-t050' -p "test_*.py"
+```
+
 ### Add ScreenShots
 
 ![Screenshot 2024-07-20 211054](https://github.com/user-attachments/assets/a81227c9-df3f-4e46-9c1f-0f70e4598163)

@@ -1,0 +1,21 @@
+test_fixture_exact_values (test_pipeline.TestSavedPipelineInterface.test_fixture_exact_values)
+Verify fixture contains exactly 8 rows with required values. ... ok
+test_inference_requires_no_training_data (test_pipeline.TestSavedPipelineInterface.test_inference_requires_no_training_data)
+Verify pipeline can predict on fresh unlabelled records without training data. ... ok
+test_mismatched_model_weights_rejected (test_pipeline.TestSavedPipelineInterface.test_mismatched_model_weights_rejected)
+Verify weight dimension mismatch against feature_order raises PipelineValidationError. ... ok
+test_save_and_reload_predictions_equivalence (test_pipeline.TestSavedPipelineInterface.test_save_and_reload_predictions_equivalence)
+Verify predictions before saving and after reloading are identical. ... ok
+test_schema_validation_invalid_type (test_pipeline.TestSavedPipelineInterface.test_schema_validation_invalid_type)
+Verify non-convertible types raise PipelineValidationError. ... ok
+test_schema_validation_missing_field (test_pipeline.TestSavedPipelineInterface.test_schema_validation_missing_field)
+Verify records missing required features raise PipelineValidationError. ... ok
+test_schema_validation_non_finite (test_pipeline.TestSavedPipelineInterface.test_schema_validation_non_finite)
+Verify non-finite float values raise PipelineValidationError. ... ok
+test_unsupported_schema_version_rejected (test_pipeline.TestSavedPipelineInterface.test_unsupported_schema_version_rejected)
+Verify unsupported schema versions raise PipelineValidationError upon instantiation. ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.009s
+
+OK

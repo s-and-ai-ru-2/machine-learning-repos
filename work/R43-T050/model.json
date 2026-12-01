@@ -1,0 +1,27 @@
+{
+  "schema_version": "1.0.0",
+  "seed": 42,
+  "feature_order": [
+    "x1",
+    "x2"
+  ],
+  "algorithm": {
+    "name": "logistic_regression",
+    "parameters": {
+      "learning_rate": 0.05,
+      "max_epochs": 1,
+      "max_steps": 20
+    }
+  },
+  "model_parameters": {
+    "weights": [
+      0.18966944956322146,
+      -0.0035173395014459208
+    ],
+    "bias": -0.002134696489734078
+  },
+  "preprocessing": {
+    "scaling": "none",
+    "imputation": "none"
+  }
+}
