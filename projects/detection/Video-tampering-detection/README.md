@@ -67,3 +67,7 @@ Contributions are welcome! If you find any bugs or have suggestions for improvem
 
 ## License
 This project is licensed under the MIT License. See the `LICENSE` file for more details.
+
+## Course Checks
+
+- [`R43-T023`: Minimal Majority-Class Baseline](course-checks/r43-t023/README.md)
