@@ -1,0 +1,8 @@
+Python 3.15.2
+test_balanced_train_tie_breaks_to_zero (test_pipeline.TestMajorityClassBaseline.test_balanced_train_tie_breaks_to_zero) ... ok
+test_imbalanced_train_picks_majority (test_pipeline.TestMajorityClassBaseline.test_imbalanced_train_picks_majority) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.000s
+
+OK
