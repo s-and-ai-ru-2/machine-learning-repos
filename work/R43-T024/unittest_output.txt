@@ -1,0 +1,8 @@
+test_concrete_classification_metric_reference_case (test_pipeline.TestHandwrittenDigitMetricContract.test_concrete_classification_metric_reference_case) ... ok
+test_synthetic_4x4_image_fixture_and_held_out_evaluation (test_pipeline.TestHandwrittenDigitMetricContract.test_synthetic_4x4_image_fixture_and_held_out_evaluation) ... ok
+test_zero_denominator_behavior_explicit (test_pipeline.TestHandwrittenDigitMetricContract.test_zero_denominator_behavior_explicit) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.000s
+
+OK

@@ -1,0 +1,50 @@
+{
+  "dataset_type": "synthetic_cpu_smoke_fixture",
+  "is_real_dataset": false,
+  "notice": "CPU SMOKE FIXTURE ONLY: These six 4x4 grayscale images are synthetic pipeline verification fixtures and are NOT observations from any real handwritten digit dataset.",
+  "schema": [
+    "record_id",
+    "group_id",
+    "pixels",
+    "label"
+  ],
+  "seed": 43024,
+  "rows": [
+    {
+      "record_id": "img-001",
+      "group_id": "grp-01",
+      "pixels": [[0, 0, 0, 0], [0, 0, 0, 0], [0, 0, 0, 0], [0, 0, 0, 0]],
+      "label": 0
+    },
+    {
+      "record_id": "img-002",
+      "group_id": "grp-02",
+      "pixels": [[0, 0, 0, 0], [0, 0, 0, 0], [0, 0, 0, 0], [0, 0, 0, 0]],
+      "label": 0
+    },
+    {
+      "record_id": "img-003",
+      "group_id": "grp-03",
+      "pixels": [[0, 0, 0, 0], [0, 0, 0, 0], [0, 0, 0, 0], [0, 0, 0, 0]],
+      "label": 0
+    },
+    {
+      "record_id": "img-004",
+      "group_id": "grp-01",
+      "pixels": [[255, 0, 0, 0], [0, 255, 0, 0], [0, 0, 255, 0], [0, 0, 0, 255]],
+      "label": 1
+    },
+    {
+      "record_id": "img-005",
+      "group_id": "grp-02",
+      "pixels": [[255, 0, 0, 0], [0, 255, 0, 0], [0, 0, 255, 0], [0, 0, 0, 255]],
+      "label": 1
+    },
+    {
+      "record_id": "img-006",
+      "group_id": "grp-03",
+      "pixels": [[255, 0, 0, 0], [0, 255, 0, 0], [0, 0, 255, 0], [0, 0, 0, 255]],
+      "label": 1
+    }
+  ]
+}
