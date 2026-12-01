@@ -1,0 +1,65 @@
+{
+  "status": "SUCCESS",
+  "task_id": "R43-T049",
+  "seed": 42,
+  "invariance_check": {
+    "status": "PASS",
+    "sample_count": 8,
+    "is_invariant": true,
+    "mismatches": [],
+    "original_order": [
+      "rec_001",
+      "rec_002",
+      "rec_003",
+      "rec_004",
+      "rec_005",
+      "rec_006",
+      "rec_007",
+      "rec_008"
+    ],
+    "permuted_order": [
+      "rec_004",
+      "rec_003",
+      "rec_007",
+      "rec_008",
+      "rec_002",
+      "rec_006",
+      "rec_005",
+      "rec_001"
+    ],
+    "predictions_by_id": {
+      "rec_001": {
+        "predicted_label": 0,
+        "predicted_proba": 0.4985869947638008
+      },
+      "rec_002": {
+        "predicted_label": 1,
+        "predicted_proba": 0.5458749733035607
+      },
+      "rec_003": {
+        "predicted_label": 1,
+        "predicted_proba": 0.5923495532398794
+      },
+      "rec_004": {
+        "predicted_label": 1,
+        "predicted_proba": 0.6372287700530648
+      },
+      "rec_005": {
+        "predicted_label": 1,
+        "predicted_proba": 0.6798376398756875
+      },
+      "rec_006": {
+        "predicted_label": 1,
+        "predicted_proba": 0.7196437560151893
+      },
+      "rec_007": {
+        "predicted_label": 1,
+        "predicted_proba": 0.7562750249303638
+      },
+      "rec_008": {
+        "predicted_label": 1,
+        "predicted_proba": 0.7895199305075474
+      }
+    }
+  }
+}

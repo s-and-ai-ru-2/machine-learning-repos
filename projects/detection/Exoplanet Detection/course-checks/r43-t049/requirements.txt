@@ -1,0 +1,4 @@
+# Exoplanet Detection Robustness Dependencies
+# Task ID: R43-T049
+# Python >= 3.8
+numpy>=1.20.0,<=2.4.6

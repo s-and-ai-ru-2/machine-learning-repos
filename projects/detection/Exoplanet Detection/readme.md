@@ -68,3 +68,13 @@ The models are evaluated using the following metrics:
 - This project effectively demonstrates the application of various machine learning techniques to classify stars as exoplanets or non-exoplanets based on their flux data. 
 - The K-Nearest Neighbors (KNN) model emerged as the most accurate classifier, achieving an impressive accuracy of 93%. 
 - This high performance illustrates the potential of machine learning methods in exoplanet detection, enabling more efficient analysis of astronomical data.
+
+## Automated Smoke Tests (Course Checks)
+
+For automated continuous integration and input perturbation robustness testing, an isolated CPU smoke test is provided in [`course-checks/r43-t049/`](course-checks/r43-t049/README.md).
+
+Run unit tests via:
+```bash
+python3 -m unittest discover -s 'projects/detection/Exoplanet Detection/course-checks/r43-t049' -p "test_*.py"
+```
+

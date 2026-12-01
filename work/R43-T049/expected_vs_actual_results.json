@@ -1,0 +1,28 @@
+{
+  "task_id": "R43-T049",
+  "is_invariant": {
+    "expected": true,
+    "actual": true
+  },
+  "mismatches_count": 0,
+  "original_order": [
+    "rec_001",
+    "rec_002",
+    "rec_003",
+    "rec_004",
+    "rec_005",
+    "rec_006",
+    "rec_007",
+    "rec_008"
+  ],
+  "permuted_order": [
+    "rec_004",
+    "rec_003",
+    "rec_007",
+    "rec_008",
+    "rec_002",
+    "rec_006",
+    "rec_005",
+    "rec_001"
+  ]
+}
