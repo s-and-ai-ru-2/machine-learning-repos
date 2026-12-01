@@ -1,0 +1,8 @@
+Python 3.15.2
+test_deterministic_and_stratified (test_pipeline.TestSplitManifest.test_deterministic_and_stratified) ... ok
+test_rejects_group_leakage (test_pipeline.TestSplitManifest.test_rejects_group_leakage) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.000s
+
+OK
