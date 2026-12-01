@@ -1,0 +1,19 @@
+{
+  "dataset_note": "SYNTHETIC PIPELINE VERIFICATION FIXTURE — NOT observations from any real-world dataset.",
+  "split_design": {
+    "seed": 43,
+    "train": ["rec-01", "rec-02", "rec-05", "rec-06"],
+    "val": ["rec-03", "rec-07"],
+    "test": ["rec-04", "rec-08"]
+  },
+  "rows": [
+    {"record_id": "rec-01", "group_id": "grp-a", "x1": 0, "x2": 1, "label": 0},
+    {"record_id": "rec-02", "group_id": "grp-b", "x1": 1, "x2": 1, "label": 0},
+    {"record_id": "rec-03", "group_id": "grp-c", "x1": 2, "x2": 1, "label": 0},
+    {"record_id": "rec-04", "group_id": "grp-d", "x1": 3, "x2": 1, "label": 0},
+    {"record_id": "rec-05", "group_id": "grp-e", "x1": 4, "x2": 1, "label": 1},
+    {"record_id": "rec-06", "group_id": "grp-f", "x1": 5, "x2": 1, "label": 1},
+    {"record_id": "rec-07", "group_id": "grp-g", "x1": 6, "x2": 1, "label": 1},
+    {"record_id": "rec-08", "group_id": "grp-h", "x1": 7, "x2": 1, "label": 1}
+  ]
+}
