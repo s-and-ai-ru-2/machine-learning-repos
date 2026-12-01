@@ -1,0 +1,17 @@
+test_aggregate_counts_match_detailed_rows (test_pipeline.TestErrorAnalysisReport.test_aggregate_counts_match_detailed_rows)
+Verify summary counts match detailed error rows exactly. ... ok
+test_correct_records_excluded_from_detailed_errors (test_pipeline.TestErrorAnalysisReport.test_correct_records_excluded_from_detailed_errors)
+Verify correctly predicted observations are strictly excluded from detailed error list. ... ok
+test_fixture_exact_values (test_pipeline.TestErrorAnalysisReport.test_fixture_exact_values)
+Verify fixture contains exactly 8 rows with required values. ... ok
+test_invalid_input_handling (test_pipeline.TestErrorAnalysisReport.test_invalid_input_handling)
+Verify corrupt records or missing predictions raise ValueError. ... ok
+test_report_generation_and_injected_error (test_pipeline.TestErrorAnalysisReport.test_report_generation_and_injected_error)
+Verify report generates with injected error at rec_004. ... ok
+test_reproducibility (test_pipeline.TestErrorAnalysisReport.test_reproducibility)
+Verify error analysis report is deterministic across multiple runs. ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.009s
+
+OK

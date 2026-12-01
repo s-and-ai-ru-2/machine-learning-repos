@@ -1,0 +1,17 @@
+{
+  "task_id": "R43-T048",
+  "total_records": {
+    "expected": 8,
+    "actual": 8
+  },
+  "injected_error": {
+    "expected_record_id": "rec_004",
+    "actual_error_records": [
+      "rec_002",
+      "rec_003",
+      "rec_004"
+    ],
+    "injected_found": true
+  },
+  "aggregate_error_count_matches": true
+}

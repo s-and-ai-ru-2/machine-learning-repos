@@ -1,0 +1,56 @@
+{
+  "status": "SUCCESS",
+  "task_id": "R43-T048",
+  "seed": 42,
+  "injected_error_id": "rec_004",
+  "summary": {
+    "total_records": 8,
+    "correct_count": 5,
+    "error_count": 3,
+    "error_rate": 0.375,
+    "errors_by_category": {
+      "threshold_boundary": 2,
+      "injected_test_error": 1
+    }
+  },
+  "detailed_errors": [
+    {
+      "record_id": "rec_002",
+      "expected": 0,
+      "predicted": 1,
+      "reason_category": "threshold_boundary"
+    },
+    {
+      "record_id": "rec_003",
+      "expected": 0,
+      "predicted": 1,
+      "reason_category": "threshold_boundary"
+    },
+    {
+      "record_id": "rec_004",
+      "expected": 0,
+      "predicted": 1,
+      "reason_category": "injected_test_error"
+    }
+  ],
+  "predictions": {
+    "rec_001": 0,
+    "rec_002": 1,
+    "rec_003": 1,
+    "rec_004": 1,
+    "rec_005": 1,
+    "rec_006": 1,
+    "rec_007": 1,
+    "rec_008": 1
+  },
+  "probabilities": {
+    "rec_001": 0.4985869947638008,
+    "rec_002": 0.5458749733035607,
+    "rec_003": 0.5923495532398794,
+    "rec_004": 0.6372287700530648,
+    "rec_005": 0.6798376398756875,
+    "rec_006": 0.7196437560151893,
+    "rec_007": 0.7562750249303638,
+    "rec_008": 0.7895199305075474
+  }
+}
